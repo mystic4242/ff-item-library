@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /*?o=
+Disallow: /*?p=
+Disallow: /*?q=
+
+Sitemap: https://ff-item.netlify.app/sitemap.xml
