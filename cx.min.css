@@ -904,3 +904,25 @@ select option { background: #151515; color: #f4f2ed; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Mystic loading, selection and bottom navigation */
+#loadingOverlay{background:#080808;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.loading-brand{text-align:center;color:#f4f2ed}.loading-mark{width:58px;height:58px;margin:0 auto 16px;border:1px solid rgba(201,170,112,.65);border-radius:17px;display:grid;place-items:center;font-size:22px;font-weight:800;color:#d2b783;background:rgba(255,255,255,.035)}
+.loading-brand-title{font-size:23px;font-weight:750;letter-spacing:-.7px}.loading-brand-title span{color:#c9aa70;font-weight:500}
+.loading-brand-subtitle{margin-top:7px;color:#85817a;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.loading-bar-wrapper{width:min(250px,72vw)}.loading-bar-container{background:#242321;border-radius:20px;height:3px;overflow:hidden}.loading-bar{background:#c9aa70;height:100%;border-radius:20px}
+.loading-percentage{color:#8f8b84;font-size:11px;margin-top:10px;text-align:center}
+.header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.select-mode-btn,.creator-link{border:1px solid rgba(201,170,112,.35);background:rgba(255,255,255,.045);color:#e9e5dc;border-radius:10px;padding:10px 13px;font:inherit;font-size:12px;text-decoration:none;cursor:pointer}
+.select-mode-btn.active{background:rgba(201,170,112,.16);border-color:#c9aa70;color:#e0c797}.creator-link{color:#d4b985}
+.selection-toolbar{display:none;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding:10px;border:1px solid rgba(201,170,112,.2);border-radius:12px;background:rgba(255,255,255,.035);font-size:12px;color:#c9c5bc}
+.selection-toolbar.visible{display:flex}.selection-toolbar span{margin-right:auto;color:#e8d5b2;font-weight:650}
+.selection-toolbar button{border:1px solid #38352f;background:#171614;color:#e9e5dc;border-radius:8px;padding:7px 10px;font-size:11px}
+.icon-card.dev-selected{outline:2px solid #c9aa70;outline-offset:2px}
+.bottom-nav{position:fixed;z-index:1000;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:5px;padding:6px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(17,17,17,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 10px 35px rgba(0,0,0,.4)}
+.bottom-nav-btn{min-width:78px;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;border-radius:11px;padding:7px 12px;background:transparent;color:#888;font-size:10px}
+.bottom-nav-btn.active{background:rgba(201,170,112,.13);color:#e0c18d}.nav-symbol{font-size:17px;line-height:18px}
+body{padding-bottom:85px}.mystic-tiktok-link{display:flex;align-items:center;gap:10px;text-decoration:none;color:#e8e5df}
+.tiktok-mark{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;background:#202020;color:#e8e5df;font-size:18px}
+.empty-creator-link{display:inline-flex;margin-top:12px}
+@media(max-width:600px){.header-actions{gap:8px}.select-mode-btn,.creator-link{padding:9px 11px}.selection-toolbar{gap:6px}.selection-toolbar button{padding:7px 8px}.bottom-nav{width:calc(100% - 32px);justify-content:space-around}.bottom-nav-btn{flex:1}}
